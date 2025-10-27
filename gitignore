@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+my_tf_env/
+plots/
